@@ -20,3 +20,4 @@
 | 2026-11-30 | [連結](https://hackmd.io/@c6jj3-YCT2GTWh_4-KyUxw/SkQAZZ3k7g) | 和體育系陳老師第一次開會，確認龍舟方向為先對上屆遺留問題進行優化|
 | 2026-12-02 | [連結](https://hackmd.io/@sheeeep/BymyD0TkXl) | 龍舟專題進度報告，跟學長姐拿權重、確認模型問題發生原因|
 | 2026-12-09 | [連結](https://hackmd.io/qGXDhEuuT9-nxfS5m1_4qw?view) | 驗證成果 + 下次與體育組開會要敲定專題題目 |
+| 2026-12-14 | [連結](https://hackmd.io/@c6jj3-YCT2GTWh_4-KyUxw/H1cAtDAgXl) | 和體育組第二次開會，體育組同意提供水上資料集以及提供體育組 demo 網站 |
