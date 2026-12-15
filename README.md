@@ -1,9 +1,10 @@
+> 本 repo 名稱沿用舊題目（人臉防偽），目前是龍舟專題的文件庫。現況見 [STATUS.md](/STATUS.md)。
+
 ## 從哪裡開始
 
 | 想知道 | 去哪 |
 |---|---|
 | 現在的任務與進度 | [`STATUS.md`](/STATUS.md) |
-| 需求是什麼 | [`docs/requirements/`](/docs/requirements/) |
 | 為什麼這樣決定 | [`docs/adr/`](/docs/adr/) |
 | 實驗做了什麼、結果如何 | [`tasks/`](/tasks/) |
 | 階段彙整 | [`docs/reports/`](/docs/reports/) |
@@ -15,7 +16,6 @@
 ├── README.md
 ├── STATUS.md                # 任務表、待議
 ├── docs/
-│   ├── requirements/        # 需求文件
 │   ├── adr/                 # 決策紀錄
 │   ├── meeting/             # 跟助教開會的會議紀錄
 │   └── reports/             # 階段彙整
