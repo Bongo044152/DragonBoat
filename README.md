@@ -1,4 +1,4 @@
-> 本 repo 名稱沿用舊題目（人臉防偽），目前是龍舟專題的文件庫。現況見 [STATUS.md](/STATUS.md)。
+> 本 repo 原名 Facial_recognition（舊題目：人臉防偽），12-19 改名為 DragonBoat，目前是龍舟專題的文件庫。現況見 [STATUS.md](/STATUS.md)。
 
 ## 從哪裡開始
 
