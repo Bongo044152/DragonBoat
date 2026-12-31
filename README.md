@@ -1,8 +1,10 @@
+# 龍舟專題
+
 > 本 repo 原名 Facial_recognition（舊題目：人臉防偽），12-19 改名為 DragonBoat，目前是龍舟專題的文件庫。現況見 [STATUS.md](/STATUS.md)。
 
 ## 從哪裡開始
 
-| 想知道 | 去哪 |
+| 想知道 | 對應位置 |
 |---|---|
 | 現在的任務與進度 | [`STATUS.md`](/STATUS.md) |
 | 為什麼這樣決定 | [`docs/adr/`](/docs/adr/) |
@@ -38,7 +40,10 @@ TODO：待 `src/` 的技術選型與目錄定案後補上。
 
 ## 連結
 
-- Hugging Face（權重與資料集）：TODO
+- 展示網站：<https://www.dragon.bongo.men/>（程式碼：[Bongo044152/dragon-boat-website](https://github.com/Bongo044152/dragon-boat-website)）
+- 室內龍舟實驗：[Bongo044152/dragon_yolo_indoor_exp](https://github.com/Bongo044152/dragon_yolo_indoor_exp)
+- 室內模型 YOLOv11-pose 權重：[ndhu411321220/dragonboat-weights](https://huggingface.co/ndhu411321220/dragonboat-weights)
+- 室內資料集：[ndhu411321220/dragonboat-dataset](https://huggingface.co/datasets/ndhu411321220/dragonboat-dataset)
 <!-- - 需求文件：[`docs/requirements/`](/docs/requirements/) -->
 
 權重與資料集放在 Hugging Face，不放在本 repo。
