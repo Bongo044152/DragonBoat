@@ -13,7 +13,7 @@ flowchart LR
 - 偵測兩個點：p1 握把端、p2 槳尖。
 - 模型輸入是連續三幀灰階（需要下一幀），所以目前只做離線分析。
 - 前屆的方法（RF-DETR＋ViTPose）只作參考與比較基準。
-- 模型與後處理的選擇理由、實驗數據：看實驗 repo 的[總覽](https://github.com/Bongo044152/dragon_yolo_indoor_exp/blob/main/records/overview.md)，這裡不重抄。
+- 模型與後處理的選型依據及實驗數據，詳見實驗 repo 的[總覽](https://github.com/Bongo044152/dragon_yolo_indoor_exp/blob/main/records/overview.md)，本文件不重複收錄。
 - 入水／出水的定義：[ADR-003](/docs/adr/ADR-003.md)。
 
 ## 資料
@@ -35,13 +35,13 @@ flowchart LR
 - 報告不要只展示網站，要有流程圖與架構圖，分工寫在簡報上。
 - 網站上 AI 產生的文字要改寫。
 
-## 目前學到的事（12-25，模型實驗）
+## 模型實驗主要發現（12-25）
 
 - 場景多樣性[影響最大](https://discord.com/channels/1397794408061206628/1397794408061206631/1585509770037690480)。
 - 黑色衣服、條紋、船槳軌跡等會[形成干擾](https://discord.com/channels/1397794408061206628/1397794408061206631/1585510566565519453)。
 - 網路影片與實際場景[差距大](https://discord.com/channels/1397794408061206628/1397794408061206631/1585510960607658096)。
 - 同場景超過 100 張後[效益明顯遞減](https://discord.com/channels/1397794408061206628/1397794408061206631/1585511885678313524)；標註應[挑困難、不重複的畫面](https://discord.com/channels/1397794408061206628/1397794408061206631/1585512017148780678)。
 
-## 起步參考
+## 參考資源
 
-[notebooks/yolov11s.ipynb](/notebooks/yolov11s.ipynb) 是 11 月起步時的 YOLOv11s-pose 範例，不是現行訓練流程（已移除輸出圖片）。前屆完整成果見 [docs/references/](/docs/references/README.md)。
+[notebooks/yolov11s.ipynb](/notebooks/yolov11s.ipynb) 為 11 月專題初期的 YOLOv11s-pose 範例，並非現行訓練流程（輸出圖片已移除）。前屆完整成果見 [docs/references/](/docs/references/README.md)。

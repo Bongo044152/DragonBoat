@@ -2,7 +2,7 @@
 
 由新到舊。
 
-## 龍舟期（11-12 起）
+## 龍舟專題階段（11-12 起）
 
 | 日期 | 紀錄 | 重點 |
 |---|---|---|
@@ -15,9 +15,9 @@
 | 2026-11-18 | [連結](https://hackmd.io/@411321261/HJrSr53Czx) | 確認龍舟方向：水上資料等教授、室內資料跟學長姐拿 |
 | 2026-11-12 | [連結](https://hackmd.io/@c6jj3-YCT2GTWh_4-KyUxw/S1iFG9NRMx) | 第一次和教授開會，得到專題題目為延續做去年龍舟題目 |
 
-11-12 報告用的簡報（舊題候選）在 [archive/old-topics/slides/](/archive/old-topics/slides/)。
+11-12 報告使用的簡報（前期候選題目）見 [archive/old-topics/slides/](/archive/old-topics/slides/)。
 
-## 舊題期
+## 前期題目階段
 
 | 日期 | 紀錄 | 重點 |
 |---|---|---|

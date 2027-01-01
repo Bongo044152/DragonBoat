@@ -1,18 +1,18 @@
 # 龍舟專題（DragonBoat）
 
-用影片分析龍舟划槳：偵測槳的兩個端點，算出入水／出水角度與回槳時間，並在網站上呈現（NDHU 專題）。
+本專題以影像分析龍舟划槳動作：偵測船槳兩端點，計算入水／出水角度與回槳時間，並透過網站呈現分析結果（NDHU 專題）。
 
-## 想知道什麼，看哪裡
+## 文件導覽
 
-| 想知道 | 看這裡 |
+| 主題 | 文件 |
 |---|---|
-| **現在做到哪、誰要做什麼** | [STATUS.md](/STATUS.md) |
-| 時間軸與甘特圖（給教授看） | [docs/timeline/](/docs/timeline/README.md) |
-| 每個人做了什麼 | [docs/timeline/people.md](/docs/timeline/people.md) |
-| 系統怎麼運作、名詞定義、報告要求 | [docs/project/overview.md](/docs/project/overview.md) |
-| 為什麼這樣決定 | [docs/adr/](/docs/adr/README.md) |
+| **專案現況與待辦事項** | [STATUS.md](/STATUS.md) |
+| 專案時程與甘特圖 | [docs/timeline/](/docs/timeline/README.md) |
+| 成員分工與貢獻紀錄 | [docs/timeline/people.md](/docs/timeline/people.md) |
+| 系統架構、名詞定義與報告要求 | [docs/project/overview.md](/docs/project/overview.md) |
+| 決策紀錄 | [docs/adr/](/docs/adr/README.md) |
 | 會議紀錄 | [docs/meeting/](/docs/meeting/README.md) |
-| 每週發生了什麼 | [docs/reports/](/docs/reports/README.md) |
+| 每週進度彙整 | [docs/reports/](/docs/reports/README.md) |
 
 ## 相關連結
 
@@ -27,22 +27,22 @@
 ## 目錄
 
 ```
-├── STATUS.md          # 現況與待辦（待辦只寫在這裡）
+├── STATUS.md          # 專案現況與待辦事項（待辦事項統一記錄於此）
 ├── docs/
-│   ├── timeline/      # 里程碑、甘特圖、分工紀錄
+│   ├── timeline/      # 里程碑、甘特圖、分工與貢獻紀錄
 │   ├── project/       # 系統總覽
 │   ├── adr/           # 決策紀錄
 │   ├── meeting/       # 會議紀錄索引
-│   ├── reports/       # 週彙整
-│   └── references/    # 前屆成果
-├── tasks/             # 任務說明（龍舟期）
-├── notebooks/         # 起步用的參考 notebook
-└── archive/           # 舊題目時期（11-12 以前）
+│   ├── reports/       # 每週進度彙整
+│   └── references/    # 前屆專題成果
+├── tasks/             # 任務說明（龍舟專題階段）
+├── notebooks/         # 專題初期參考 notebook
+└── archive/           # 前期題目資料（11-12 以前）
 ```
 
 ## 更新方式
 
-STATUS、甘特圖、分工紀錄與週彙整由 bot 每週五依 Discord、會議紀錄與各 repo 整理，**先在 Discord 給草稿，同意後才開 PR**。寫錯或漏記，直接在 Discord 跟 bot 說。
+專案現況、甘特圖、分工紀錄與每週彙整由專題 AI 助理於每週五依 Discord 討論、會議紀錄及各 repo 彙整；**草稿先於 Discord 提交確認，經同意後始建立 PR**。內容如有錯漏，請於 Discord 回報。
 
 ## 協作規則
 
