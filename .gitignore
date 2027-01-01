@@ -1,0 +1,14 @@
+# 權重、資料集、影片放 Hugging Face 或雲端，不進 repo
+*.pt
+*.pth
+*.onnx
+*.mp4
+*.mov
+*.avi
+datasets/
+weights/
+
+# 機密與暫存
+.env
+__pycache__/
+.ipynb_checkpoints/
