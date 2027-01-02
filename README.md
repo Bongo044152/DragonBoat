@@ -1,30 +1,48 @@
-# 龍舟專題
+# 龍舟專題（DragonBoat）
 
-> 本 repo 原名 Facial_recognition（舊題目：人臉防偽），12-19 改名為 DragonBoat，目前是龍舟專題的文件庫。現況見 [STATUS.md](/STATUS.md)。
+本專題以影像分析龍舟划槳動作：偵測船槳兩端點，計算入水／出水角度與回槳時間，並透過網站呈現分析結果（NDHU 專題）。
 
-## 從哪裡開始
+## 文件導覽
 
-| 想知道 | 對應位置 |
+| 主題 | 文件 |
 |---|---|
-| 現在的任務與進度 | [`STATUS.md`](/STATUS.md) |
-| 為什麼這樣決定 | [`docs/adr/`](/docs/adr/) |
-| 實驗做了什麼、結果如何 | [`tasks/`](/tasks/) |
-| 階段彙整 | [`docs/reports/`](/docs/reports/) |
-| 跟助教開會的會議紀錄 | [`docs/meeting/`](/docs/meeting/README.md) |
+| **專案現況與待辦事項** | [STATUS.md](/STATUS.md) |
+| 專案時程與甘特圖 | [docs/timeline/](/docs/timeline/README.md) |
+| 成員分工與貢獻紀錄 | [docs/timeline/people.md](/docs/timeline/people.md) |
+| 系統架構、名詞定義與報告要求 | [docs/project/overview.md](/docs/project/overview.md) |
+| 決策紀錄 | [docs/adr/](/docs/adr/README.md) |
+| 會議紀錄 | [docs/meeting/](/docs/meeting/README.md) |
+| 每週進度彙整 | [docs/reports/](/docs/reports/README.md) |
 
-## 目錄結構
+## 相關連結
+
+| 項目 | 位置 |
+|---|---|
+| 展示網站 | <https://www.dragon.bongo.men/> |
+| 網站程式與網站待辦 | [dragon-boat-website](https://github.com/Bongo044152/dragon-boat-website) |
+| 模型實驗紀錄與決策 | [dragon_yolo_indoor_exp](https://github.com/Bongo044152/dragon_yolo_indoor_exp) |
+| 權重 | [ndhu411321220/dragonboat-weights](https://huggingface.co/ndhu411321220/dragonboat-weights) |
+| 資料集 | [ndhu411321220/dragonboat-dataset](https://huggingface.co/datasets/ndhu411321220/dragonboat-dataset) |
+
+## 目錄
 
 ```
-├── README.md
-├── STATUS.md                # 任務表、待議
+├── STATUS.md          # 專案現況與待辦事項（待辦事項統一記錄於此）
 ├── docs/
-│   ├── adr/                 # 決策紀錄
-│   ├── meeting/             # 跟助教開會的會議紀錄
-│   └── reports/             # 階段彙整
-├── tasks/
-│   └── T-xxx/               # 一任務一資料夾
-└── src/                     # 可能的原始碼
+│   ├── timeline/      # 里程碑、甘特圖、分工與貢獻紀錄
+│   ├── project/       # 系統總覽
+│   ├── adr/           # 決策紀錄
+│   ├── meeting/       # 會議紀錄索引
+│   ├── reports/       # 每週進度彙整
+│   └── references/    # 前屆專題成果
+├── tasks/             # 任務說明（龍舟專題階段）
+├── notebooks/         # 專題初期參考 notebook
+└── archive/           # 前期題目資料（11-12 以前）
 ```
+
+## 更新方式
+
+專案現況、甘特圖、分工紀錄與每週彙整由專題 AI 助理於每週五依 Discord 討論、會議紀錄及各 repo 彙整；**草稿先於 Discord 提交確認，經同意後始建立 PR**。內容如有錯漏，請於 Discord 回報。
 
 ## 協作規則
 
@@ -34,17 +52,4 @@
 4. 產出要進 repo 或 Hugging Face，任務才算完成。
 5. 每項資訊只有一個家，其他地方放連結。
 
-## 執行方式
-
-TODO：待 `src/` 的技術選型與目錄定案後補上。
-
-## 連結
-
-- 展示網站：<https://www.dragon.bongo.men/>（程式碼：[Bongo044152/dragon-boat-website](https://github.com/Bongo044152/dragon-boat-website)）
-- 室內龍舟實驗：[Bongo044152/dragon_yolo_indoor_exp](https://github.com/Bongo044152/dragon_yolo_indoor_exp)
-- 室內模型 YOLOv11-pose 權重：[ndhu411321220/dragonboat-weights](https://huggingface.co/ndhu411321220/dragonboat-weights)
-- 室內資料集：[ndhu411321220/dragonboat-dataset](https://huggingface.co/datasets/ndhu411321220/dragonboat-dataset)
-<!-- - 需求文件：[`docs/requirements/`](/docs/requirements/) -->
-
-權重與資料集放在 Hugging Face，不放在本 repo。
-含真人人臉的資料不公開。
+權重與資料集放在 Hugging Face，不放在本 repo。含真人人臉的資料不公開。
