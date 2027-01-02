@@ -6,8 +6,8 @@
 
 | 項目 | 狀態 |
 |---|---|
-| 模型 | YOLO11s-pose **v1.5**，12-25 [發布](https://discord.com/channels/1397794408061206628/1397794408061206631/1586002264659599433) |
-| 網站 | v1（模型 v1.2）已上線；v1.5 與新介面在 [PR #5](https://github.com/Bongo044152/dragon-boat-website/pull/5)，未合併 |
+| 模型 | YOLO11s-pose **v1.2**（線上版本）；v1.5 已訓練完成，尚未上線 |
+| 網站 | v1 已上線；v1.5 在 [PR #5](https://github.com/Bongo044152/dragon-boat-website/pull/5)，合併並通過 CI/CD 後始算完成 |
 | 實驗 | 現階段聚焦殘影問題，每槳指標暫緩；1/1 起[全員可參與](https://discord.com/channels/1397794408061206628/1580228639075733545/1588225905803792385) |
 | 報告 | [總進度報告](https://hackmd.io/jq_ZZaezQaurNMiWSoXySw) 已於 1/2 [上傳](https://discord.com/channels/1397794408061206628/1397794408061206631/1588895031089958944) |
 
