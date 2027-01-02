@@ -17,38 +17,4 @@
 
 各項起訖日依 Discord 訊息、會議紀錄與 commit 紀錄推定；藍色橫條表示進行中，繪至本頁更新日。
 
-```mermaid
-gantt
-    dateFormat YYYY-MM-DD
-    axisFormat %m/%d
-    todayMarker off
-
-    section 里程碑
-    前期題目探索                   :done, 2026-10-01, 2026-11-12
-    教授會議，轉為龍舟專題         :milestone, 2026-11-12, 0d
-    陳老師第一次會議               :milestone, 2026-11-30, 0d
-    體育組第二次會議               :milestone, 2026-12-14, 0d
-    網站 v1 定版                   :milestone, 2026-12-16, 0d
-    模型 v1.5 發布                 :milestone, 2026-12-25, 0d
-
-    section 模型與實驗
-    Bongo YOLOv11s 初步實作          :done, 2026-11-22, 2026-12-05
-    夜貓 研讀骨架方法              :done, 2026-11-22, 2026-12-17
-    Bongo 重現前屆與模型 v1        :done, 2026-12-05, 2026-12-12
-    Bongo 實驗與模型 v1.2 到 v1.5  :done, 2026-12-12, 2026-12-26
-    Bongo 實驗紀錄重整             :done, 2026-12-30, 2027-01-02
-
-    section 資料
-    sheeeep 網路影片蒐集與標註     :done, 2026-11-29, 2026-12-19
-    sheeeep 標註新一批網路資料     :active, 2027-01-01, 2027-01-02
-
-    section 網站
-    夜貓 骨架、播放與模型串接      :done, 2026-12-09, 2026-12-12
-    trhsrh 上傳串接與介面          :done, 2026-12-10, 2026-12-15
-    Bongo 公開部署與定版           :done, 2026-12-12, 2026-12-17
-    Bongo 每槳統計與 v1.5 介面     :active, 2026-12-22, 2027-01-02
-
-    section 報告與聯繫
-    Bongo 聯絡教授與學長姐         :done, 2026-11-22, 2026-12-17
-    夜貓與 Bongo 總進度報告        :done, 2026-12-23, 2027-01-03
-```
+![專題甘特圖](gantt.png)
